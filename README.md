@@ -1,4 +1,8 @@
 # sre-programming-language
+
+> **Note:** This is an early archival project created for learning purposes and has no practical significance.  
+> **说明：** 这是早期的个人学习与练习项目，已归档，无实际使用意义。
+
 sre programming language is a GNU programming language you can make gui desktop apps or cross-platform console apps by it,it is written in c++ and .net.Welcome to use it.If you Like it,you can develop it with us by pull request.
 ### how to build it?
 download main.cpp and then build it in c++.If you are using a linux system then delect some library that didn't work than build it.
